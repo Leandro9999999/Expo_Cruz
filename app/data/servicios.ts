@@ -62,6 +62,24 @@ export const serviciosDieselsoft: Servicio[] = [
           "Desactivación por software en la ECM para eliminar fallas de AdBlue, liberar potencia y mantener tu camión operando sin interrupciones.",
         videoUrl: "https://youtu.be/--Z6Zgz9kNc?si=C6rUre_L1ycS5R86",
       },
+
+      {
+        id: "v-02",
+        titulo: "Programación de Mando Volvo",
+
+        descripcion:
+          "La programación de mandos Volvo consiste en la codificación y sincronización electrónica de llaves inteligentes, controles remotos y sistemas de acceso sin llave (Keyless) con los módulos de seguridad e inmovilizador del vehículo.",
+        videoUrl: "https://youtube.com/shorts/qMmbhEVP2p0?si=xHILZ1bWQYZZC7ux",
+      },
+
+      {
+        id: "v-03",
+        titulo: "Cambio de Idioma y Anulación de AdBlue",
+
+        descripcion:
+          "El servicio de Cambio de Idioma y Anulación de AdBlue para Volvo ofrece la reprogramación y optimización electrónica integral de los módulos de control para adaptar los paneles de instrumentos, pantallas y alertas al idioma requerido, al mismo tiempo que desactiva por software el sistema de postratamiento SCR/AdBlue.",
+        videoUrl: "https://youtube.com/shorts/hWhSg0tUfPo?si=A5hyjLKG3xb5dr0V",
+      },
     ],
   },
   {
